@@ -12,7 +12,7 @@ possibilidade de contratar ou agendar serviços dentro do aplicativo.
 Sumário
 1. > > Integrantes
 2. > Diagramas
-2.1 > Diagrama de Classes
+3 > Diagrama de Classes
 1. > Diagrama de Atividades
 1. > Diagrama de Estados
 1. > Diagrama de Casos de Uso
