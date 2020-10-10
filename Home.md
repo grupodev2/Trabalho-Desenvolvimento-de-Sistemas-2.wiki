@@ -9,7 +9,7 @@ possibilidade de contratar ou agendar serviços dentro do aplicativo.
 
 
 ***
-### **Sumário **
+Sumário
 > > Integrantes
 > Diagramas
 > Diagrama de Classes
