@@ -10,12 +10,12 @@ possibilidade de contratar ou agendar serviços dentro do aplicativo.
 
 ***
 Sumário
-> > Integrantes
-> Diagramas
-> Diagrama de Classes
-> Diagrama de Atividades
-> Diagrama de Estados
-> Diagrama de Casos de Uso
-> Diagrama de Sequência
-> VIDE0 - Cenário de negócio
-> Wireframe
+1. > > Integrantes
+2. > Diagramas
+2.1 > Diagrama de Classes
+1. > Diagrama de Atividades
+1. > Diagrama de Estados
+1. > Diagrama de Casos de Uso
+1. > Diagrama de Sequência
+1. > VIDE0 - Cenário de negócio
+1. > Wireframe
