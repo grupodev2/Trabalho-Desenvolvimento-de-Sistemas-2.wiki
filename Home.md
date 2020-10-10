@@ -10,7 +10,7 @@ possibilidade de contratar ou agendar serviços dentro do aplicativo.
 
 ***
 Sumário
-1. > > Integrantes
+1. > > [Integrantes](https://github.com/grupodev2/Trabalho-Desenvolvimento-de-Sistemas-2/wiki/Integrantes)
 2. > Diagramas
 3. > Diagrama de Classes
 1. > Diagrama de Atividades
