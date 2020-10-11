@@ -11,7 +11,7 @@ possibilidade de contratar ou agendar serviços dentro do aplicativo.
 ***
 Sumário
 1. > > [Integrantes](https://github.com/grupodev2/Trabalho-Desenvolvimento-de-Sistemas-2/wiki/Integrantes)
-2. > Diagramas
+# Diagramas
 3. > [Diagrama de Atividades](https://github.com/grupodev2/Trabalho-Desenvolvimento-de-Sistemas-2/wiki/Diagrama-de-Atividades)
 1. > [Diagrama de Classes](https://github.com/grupodev2/Trabalho-Desenvolvimento-de-Sistemas-2/wiki/Diagrama-de-Classes)
 1. > [Diagrama de Estados](https://github.com/grupodev2/Trabalho-Desenvolvimento-de-Sistemas-2/wiki/Diagrama-de-Estados)
